@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Examen d'anglais progressif, de A1 à C2</title>
+<meta name="claude:search" content="Site d'examen d'anglais gratuit en six niveaux, de A1 à C2, avec consignes en français, ouvert à tous les candidats. On crée son parcours, on écoute des audios, on complète des dictées, on répond à des questions de grammaire et de lecture, on écrit un texte. Chaque niveau validé ouvre le suivant sur une ligne de métro bleue. Test de niveau CECRL, English level test.">
+<meta name="description" content="Testez votre anglais gratuitement, de A1 à C2 : audios, dictées, grammaire, lecture et écrit. Chaque niveau validé ouvre le suivant. Sans inscription.">
+<meta property="og:title" content="Examen d'anglais progressif, de A1 à C2"><meta property="og:description" content="Audios, dictées, grammaire, lecture et écrit. Gratuit et sans inscription."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231238b8'/%3E%3Cpath d='M6 24h8l5-14h7' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Cabin;font-weight:400;font-display:swap;src:url(fonts/cabin-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Cabin;font-weight:500;font-display:swap;src:url(fonts/cabin-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Cabin;font-weight:600;font-display:swap;src:url(fonts/cabin-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Cabin;font-weight:700;font-display:swap;src:url(fonts/cabin-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#11141d);--ink:light-dark(#12172a,#eef0f8);--dim:light-dark(#555d75,#a9b0c6);--rule:light-dark(#d3d8e6,#343b51);--soft:light-dark(#eef1fb,#1b2132);--hero:light-dark(#1238b8,#0e2b8f);--blue:light-dark(#1238b8,#9db4ff);--red:#d8202c;--ok:light-dark(#08704b,#5fd6a5);--ko:light-dark(#b81824,#ff8d93)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Cabin,"Gill Sans",Calibri,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,33px);line-height:1.15;margin:0 0 12px}h3{font-size:19px;margin:0 0 8px;line-height:1.3}
+p{margin:0 0 12px;max-width:68ch}small,.dim{color:var(--dim);font-size:15px}
+button{font:600 16px/1.2 Cabin,'Gill Sans',Calibri,sans-serif;min-height:44px;padding:10px 18px;border-radius:6px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--blue)}button:disabled{opacity:.5;cursor:default}
+button.go{background:var(--red);border-color:var(--red);color:#fff;font-size:18px;padding:13px 24px}button.go:hover{background:#b81824}
+button.lnk{border:0;background:none;color:var(--blue);text-decoration:underline;padding:10px 0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.hero :focus-visible{outline-color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero{background:var(--hero);color:#fff}.hero p{color:#e3e9ff;margin:12px 0 0}
+.map{position:relative;height:clamp(250px,36vw,370px);margin-top:18px}
+.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.map path{fill:none;stroke-width:11;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.st{position:absolute;transform:translate(-50%,-23px);width:clamp(52px,14vw,130px);border:0!important;background:none;color:#fff;padding:0;display:grid;justify-items:center;gap:5px;font-weight:500;font-size:14px}
+.st i{width:46px;height:46px;border-radius:50%;background:var(--hero);border:7px solid #8fa5ec;display:grid;place-items:center;font:700 21px/1 Cabin,sans-serif}
+.st.ok{color:#fff}.bar b{white-space:nowrap}.st.ok i{background:#fff;border-color:#fff;color:#1238b8}.st.cur i{background:var(--red);border-color:#fff}
+.st b{font-size:clamp(23px,3.4vw,34px);line-height:1}.st.sel b{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
+.st span{line-height:1.2}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(24px,5vw,64px)}
+.parts{list-style:none;padding:0;margin:14px 0 20px}.parts li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--rule)}.parts b{color:var(--blue)}
+.soft{background:var(--soft)}
+.bar{display:grid;grid-template-columns:120px 1fr 56px;gap:12px;align-items:center;padding:7px 0}.bar div{height:16px;background:var(--rule);position:relative;border-radius:3px}.bar div i{position:absolute;inset:0 auto 0 0;background:var(--blue);border-radius:3px}.bar.lo div i{background:var(--red)}.bar div::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:2px solid var(--ink)}.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.hist button{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;width:100%;text-align:left;border:0;border-top:1px solid var(--rule);border-radius:0;background:none;align-items:center;font-weight:500}.hist b{font-size:21px}
+.steps{display:flex;gap:6px;overflow-x:auto;padding:4px;margin:14px -4px 0}.steps button{flex:none;padding:8px 13px;background:transparent;color:#fff;border-color:#8fa5ec;font-size:15px}.steps [aria-current]{background:#fff;color:#1238b8;border-color:#fff}
+.q{border:0;padding:0;margin:0 0 26px}.q legend,.q .ql{font-weight:600;padding:0;margin-bottom:8px;font-size:18px;display:block}
+.op{display:flex;gap:12px;align-items:center;min-height:46px;padding:9px 14px;border:1.5px solid var(--rule);border-radius:6px;margin-bottom:7px;cursor:pointer;max-width:640px}.op:hover{border-color:var(--blue)}.op:has(:checked){background:var(--soft);border-color:var(--blue)}.op input{width:19px;height:19px;accent-color:#1238b8;flex:none;margin:0}
+input[type=text],textarea{font:500 17px/1.5 Cabin,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--dim);border-radius:5px;padding:8px 11px;min-height:44px;width:100%;max-width:340px}
+textarea{max-width:none;min-height:280px;resize:vertical}
+.dic{line-height:2.9;margin:8px 0 0;max-width:none}.dic input{display:inline-block;width:9.5em;margin:0 3px}
+.ply{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:8px;padding:12px 14px;margin:0 0 18px;max-width:640px;flex-wrap:wrap}.ply button{background:#1238b8;color:#fff;border-color:#1238b8;min-width:116px}.ply .pg{flex:1 1 110px;height:7px;background:var(--rule);border-radius:4px}.ply .pg i{display:block;height:100%;width:0;background:var(--blue);border-radius:4px}.ply small{flex:none}
+.txt{white-space:pre-line;background:var(--soft);padding:clamp(16px,3vw,28px);border-radius:8px;max-width:72ch;margin-bottom:26px}
+.nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--rule);padding-top:20px;margin-top:10px}
+.ok{color:var(--ok)}.ko{color:var(--ko)}.rv{border-top:1px solid var(--rule);padding:13px 0}.rv p{margin:2px 0}
+details{border-top:2px solid var(--ink);padding:4px 0}summary{font-weight:700;font-size:20px;padding:12px 0;cursor:pointer;min-height:44px}
+mark{background:none;font-weight:700}.big{font-size:clamp(62px,11vw,110px);font-weight:700;line-height:.95;font-variant-numeric:tabular-nums}
+.note{background:var(--soft);padding:13px 16px;border-radius:6px;margin:14px 0}
+.new{display:grid;gap:14px;max-width:420px;border-top:1px solid var(--rule);padding-top:18px}.new label{display:grid;gap:5px;font-weight:600}.new button{justify-self:start}
+select{font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--dim);border-radius:5px;padding:8px 11px;min-height:44px}
+.crit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;margin:0 0 14px;max-width:560px}.crit small{display:block}
+.who{display:grid;gap:0;margin:0 0 18px;max-width:640px;padding:0;list-style:none}.who li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;border-top:1px solid var(--rule);padding:9px 0}
+.file{display:inline-flex;align-items:center;min-height:44px;color:var(--blue);text-decoration:underline;cursor:pointer;font-weight:600;font-size:16px}.file:focus-within{outline:3px solid var(--blue);outline-offset:3px}.file input{position:absolute;opacity:0;width:1px;height:1px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:430px){.st i{width:38px;height:38px;border-width:6px}.st{font-size:13px}.map{height:300px}.parts li,.bar{grid-template-columns:94px 1fr}.bar{grid-template-columns:94px 1fr 54px}}
+</style></head><body>
+<main id="app"><section class="band hero"><div class="in"><h1>Examen d'anglais progressif</h1><p>Chargement de votre parcours…</p></div></section></main>
+<script src="content-a.js"></script><script src="content-b.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const fr=x=>(Math.round(x*10)/10).toLocaleString('fr-FR');
+const LV=['A1','A2','B1','B2','C1','C2'];
+const INFO={
+A1:{n:'Les bases',min:25,can:"Se présenter, poser des questions simples, comprendre des phrases courtes et lentes."},
+A2:{n:'La vie courante',min:30,can:"Raconter un week-end, se débrouiller en voyage, comprendre des messages et annonces simples."},
+B1:{n:"L'autonomie",min:45,can:"Donner son avis, raconter une expérience, suivre une conversation claire sur un sujet familier."},
+B2:{n:"L'aisance",min:60,can:"Argumenter, suivre une interview à vitesse normale, comprendre l'opinion d'un auteur dans un article."},
+C1:{n:'La maîtrise',min:75,can:"Saisir l'implicite, écrire un texte structuré et nuancé, suivre un exposé long et dense."},
+C2:{n:"L'expertise",min:80,can:"Comprendre l'ironie et les sous-entendus, écrire avec précision et style sur des sujets complexes."}};
+const SK={L:'Écoute',D:'Dictée',G:'Grammaire',R:'Lecture',W:'Écrit'}, ST=['L','D','G','R','W','S'];
+const SN={...SK,S:'Oral'};
+const vide=()=>({id:null,name:'',goal:'B2',att:[],draft:null});
+let DB={cur:null,list:[]}, S=vide(), view='home', sel=null, cur=null, step=0, ask=false, del=null, info='', saved=true;
+
+/* ---------- sauvegarde : tout reste dans le navigateur, un parcours par candidat ---------- */
+const KEY='exam-anglais-public-v1';
+const loc=()=>{if(!S.id)return;try{localStorage.setItem(KEY,JSON.stringify(DB));saved=true}catch{saved=false}};
+let dt;function saveDraft(now){S.draft.ts=Date.now();clearTimeout(dt);now?loc():dt=setTimeout(loc,400)}
+function saveAtt(a){const i=S.att.findIndex(x=>x.id===a.id);i<0?S.att.push(a):S.att[i]=a;loc()}
+const uid=()=>'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+function pick(id){S=DB.list.find(x=>x.id===id)||vide();DB.cur=S.id;view='home';sel=cur=del=null;info=''}
+function create(name,goal){S={...vide(),id:uid(),name:name.trim().slice(0,30),goal:LV.includes(goal)?goal:'B2'};DB.list.push(S);DB.cur=S.id;loc()}
+// relit un parcours enregistré ou importé : rien n'est repris sans contrôle, les notes sont recalculées
+const num=(x,d=0)=>Number.isFinite(+x)?+x:d;
+function cleanAns(f,o){const r={};for(const i of items(f)){const v=o?.[i.id];if(v==null)continue;if(i.x.k==='m'){if(Number.isInteger(v)&&v>=0&&v<i.x.o.length)r[i.id]=v}else r[i.id]=String(v).slice(0,200)}if(o?.W)r.W=String(o.W).slice(0,20000);return r}
+function clean(p){if(!p||typeof p!=='object'||!Array.isArray(p.att))return null;const c={...vide(),id:/^c[a-z0-9]{5,30}$/.test(p.id)?p.id:uid(),name:String(p.name||'Candidat').slice(0,30),goal:LV.includes(p.goal)?p.goal:'B2'};
+for(const a of p.att){if(!a||!LV.includes(a.level))continue;const ver=a.ver?1:0,f=form(a.level,ver),ans=cleanAns(f,a.ans),n=Array.isArray(a.w?.n)&&a.w.n.length===4?a.w.n.map(x=>Math.min(5,Math.max(0,num(x)))):null;
+c.att.push({id:'att-'+num(a.at)+'-'+c.att.length,at:num(a.at,Date.now()),level:a.level,ver,ans,secs:num(a.secs),sk:mark(f,ans),w:n?{n,score:n.reduce((x,y)=>x+y,0)}:null})}
+const d=p.draft;if(d&&LV.includes(d.level)){const ver=d.ver?1:0,pl={};for(const k in d.plays||{})if(/^[LDS]\d$/.test(k))pl[k]=num(d.plays[k]);c.draft={level:d.level,ver,ans:cleanAns(form(d.level,ver),d.ans),plays:pl,secs:num(d.secs),step:Math.min(5,Math.max(0,num(d.step)|0)),ts:num(d.ts)}}
+return c}
+
+/* ---------- notation ---------- */
+const norm=s=>String(s??'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"«»]/g,'').replace(/-/g,' ').replace(/\s+/g,' ').trim();
+const form=(l,v)=>EXAMS[l][v];
+const gaps=d=>[...d.matchAll(/\[([^\]]+)\]/g)].map(x=>x[1].split('|'));
+function items(f){const r=[];f.L.forEach((a,i)=>a.qs.forEach((x,j)=>r.push({s:'L',id:`L${i}-${j}`,x})));f.D.forEach((d,i)=>gaps(d).forEach((a,j)=>r.push({s:'D',id:`D${i}-${j}`,x:{k:'t',a}})));f.G.forEach((x,i)=>r.push({s:'G',id:'G'+i,x}));f.R.qs.forEach((x,i)=>r.push({s:'R',id:'R'+i,x}));return r}
+const good=(x,a)=>x.k==='m'?a===0:x.a.some(y=>norm(y)===norm(a))&&norm(a)!=='';
+function mark(f,ans){const o={L:[0,0],D:[0,0],G:[0,0],R:[0,0]};for(const i of items(f)){o[i.s][1]++;if(good(i.x,ans[i.id]))o[i.s][0]++}return o}
+function pct(a){const p={};for(const k in a.sk)p[k]=Math.round(100*a.sk[k][0]/a.sk[k][1]);if(a.w)p.W=Math.round(a.w.score*5);return p}   // W : note indicative, hors total
+function verdict(a){const p=pct(a),v=['L','D','G','R'].map(k=>p[k]),tot=Math.round(v.reduce((x,y)=>x+y,0)/4);return{p,tot,pass:tot>=70&&v.every(x=>x>=50)}}
+const passed=l=>S.att.some(a=>a.level===l&&verdict(a).pass);
+const next=()=>LV.find(l=>!passed(l));
+const words=s=>(String(s??'').match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu)||[]).length;
+const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);h^=h>>>15;h=Math.imul(h,2246822519);return(h^h>>>13)>>>0};
+const mix=(x,key)=>x.o.map((o,i)=>[o,i]).sort((a,b)=>hash(key+a[0])-hash(key+b[0]));
+
+/* ---------- audio ---------- */
+const au=new Audio();let auBtn=null;
+const maxPlay=l=>l==='A1'||l==='A2'?3:2;
+const file=(l,v,n)=>`audio/${l}${'AB'[v]}-${n}.mp3`;
+function ply(l,v,n,lim){const used=S.draft?.plays?.[n]||0,left=lim?lim-used:9;return `<div class="ply"><button data-play="${n}" data-src="${file(l,v,n)}" data-lim="${lim||0}" ${left<1?'disabled':''}>Écouter</button><div class="pg"><i></i></div><small role="status">${lim?leftTxt(left):'Écoute libre'}</small></div>`}
+const leftTxt=n=>n<1?'Plus d\'écoute':n===1?'1 écoute restante':n+' écoutes restantes';
+function reset(){if(!auBtn)return;const b=auBtn,lim=+b.dataset.lim,left=lim-(S.draft?.plays?.[b.dataset.play]||0);auBtn=null;b.textContent='Écouter';if(lim){b.disabled=left<1;b.parentNode.querySelector('small').textContent=leftTxt(left)}b.parentNode.querySelector('.pg i').style.width='0'}
+function play(b){if(auBtn===b){if(au.paused){au.play();b.textContent='Pause'}else{au.pause();b.textContent='Reprendre'}return}
+ au.pause();reset();auBtn=b;au.src=b.dataset.src;b.textContent='Pause';
+ au.play().then(()=>{if(+b.dataset.lim&&S.draft){const p=S.draft.plays;p[b.dataset.play]=(p[b.dataset.play]||0)+1;saveDraft();b.parentNode.querySelector('small').textContent=leftTxt(+b.dataset.lim-p[b.dataset.play])}}).catch(e=>{if(e.name==='AbortError')return;if(auBtn===b)reset();b.parentNode.querySelector('small').textContent="L'audio n'a pas pu se lancer. Réessayez."})}
+au.ontimeupdate=()=>{if(auBtn&&au.duration)auBtn.parentNode.querySelector('.pg i').style.width=100*au.currentTime/au.duration+'%'};
+au.onended=reset;
+const stop=()=>{au.pause();auBtn=null;try{rec?.abort()}catch{}};
+
+/* ---------- accueil ---------- */
+const X=[8,25,42,59,76,92],Y=[82,68,54,40,26,12];
+function path(n){let d=`M${X[0]} ${Y[0]}`;for(let i=1;i<=n;i++)d+=`L${X[i]-11} ${Y[i-1]}L${X[i]-5} ${Y[i]}L${X[i]} ${Y[i]}`;return d}
+const day=t=>new Date(t).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+function bars(p){return Object.keys(SK).map(k=>p[k]==null?`<div class="bar"><span>${SK[k]}</span><div></div><b>–</b></div>`:`<div class="bar ${p[k]<50?'lo':''}"><span>${SK[k]}</span><div><i style="width:${p[k]}%"></i></div><b>${p[k]} %</b></div>`).join('')}
+function home(){const n=next(),ni=n?LV.indexOf(n):6,l=sel||S.draft?.level||n||'C2',I=INFO[l],i=LV.indexOf(l),dr=S.draft&&S.draft.level===l,open=i<=ni,done=passed(l),tries=S.att.filter(a=>a.level===l).length,last=[...S.att].sort((a,b)=>b.at-a.at);
+app.innerHTML=`<section class="band hero"><div class="in"><h1>Examen d'anglais progressif</h1>
+<p>${S.id?esc(S.name)+', ':''}${ni===6?'vous avez validé toute la ligne, de A1 à C2.':ni?`niveau validé : ${LV[ni-1]}. Prochain arrêt : ${n}.`:S.id?'on part des bases. Chaque niveau validé ouvre le suivant.':'Six niveaux, de A1 à C2, avec audios et corrections. Chaque niveau validé ouvre le suivant. Gratuit et sans inscription.'}</p>
+<div class="map"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${path(5)}" stroke="#8fa5ec"/>${ni?`<path d="${path(Math.min(ni,5))}" stroke="#fff"/>`:''}</svg>
+${LV.map((x,j)=>`<button class="st ${passed(x)?'ok':''} ${x===n?'cur':''} ${x===l?'sel':''}" data-sel="${x}" style="left:${X[j]}%;top:${Y[j]}%" aria-pressed="${x===l}"><i>${passed(x)?'✓':''}</i><b>${x}</b><span>${passed(x)?'Validé':'Mois '+(j+1)}${S.id&&x===S.goal?'<br>Objectif':''}</span></button>`).join('')}</div></div></section>
+<section class="band"><div class="in two"><div><h2>${l} : ${I.n.toLowerCase()}</h2><p>${I.can}</p>
+<ul class="parts"><li><b>Écoute</b><span>2 audios, ${form(l,0).L.reduce((s,a)=>s+a.qs.length,0)} questions, ${maxPlay(l)} écoutes par audio</span></li><li><b>Dictée</b><span>${form(l,0).D.length} phrases à compléter en écoutant</span></li><li><b>Grammaire</b><span>${form(l,0).G.length} questions de grammaire et de vocabulaire</span></li><li><b>Lecture</b><span>1 texte, ${form(l,0).R.qs.length} questions</span></li><li><b>Écrit</b><span>1 texte d'au moins ${form(l,0).W.min} mots, à faire corriger, hors total</span></li><li><b>Oral</b><span>2 phrases à répéter, entraînement non noté</span></li></ul>
+${S.id?`<div class="row">${open||dr?`<button class="go" data-start="${l}">${dr?'Reprendre':done?'Repasser':tries?'Réessayer':'Commencer'} l'examen ${l}</button><span class="dim">Environ ${I.min} minutes</span>`:`<button disabled>Fermé : validez d'abord ${LV[i-1]}</button><button class="lnk" data-start="${l}">Passer cet examen quand même</button>`}</div>`:creer(l)}
+${S.draft&&!dr?`<p class="note">Vous avez un examen ${S.draft.level} en cours. En commencer un autre l'efface. <button class="lnk" data-sel="${S.draft.level}">Voir l'examen en cours</button></p>`:''}</div>
+<div><h3>Comment valider un niveau</h3><p>Il faut 70 % au total et au moins 50 % dans chaque épreuve. Quatre épreuves comptent, à parts égales : écoute, dictée, grammaire et lecture. L'écrit et l'oral servent d'entraînement.</p><p>Si vous échouez, vous repassez le niveau avec l'autre version de l'examen. Il y en a deux par niveau.</p><p>Le rythme conseillé est d'un niveau par mois. Si un niveau est facile pour vous, passez tout de suite au suivant.</p><p class="dim">Cet examen sert à s'entraîner et à se situer. Il ne remplace pas un certificat officiel comme l'IELTS ou le Cambridge.</p></div></div></section>
+<section class="band soft"><div class="in">${last.length?`<div class="two"><div><h2>Votre dernier examen : ${last[0].level}</h2>${bars(verdict(last[0]).p)}<small>Le trait vertical marque les 50 % à atteindre.</small></div><div class="hist"><h2>Historique</h2>${last.map(a=>{const v=verdict(a);return `<button data-att="${esc(a.id)}"><b>${a.level}</b><span>${day(a.at)}<br><small>${v.pass?'Validé':'Non validé'}</small></span><b>${v.tot} %</b></button>`}).join('')}</div></div>`:`<h2>Vos résultats</h2><p>Vos notes par épreuve et votre historique s'afficheront ici après le premier examen.</p>`}
+</div></section>${candidats()}<section class="band soft"><div class="in"><h3>Vos données restent chez vous</h3><p class="dim">Le site n'a pas de compte et ne collecte rien : prénom, réponses et notes sont enregistrés seulement dans ce navigateur. Les voix des audios sont des voix de synthèse.</p></div></section>`}
+const creer=l=>`<form class="new" id="new"><h3>Créer mon parcours</h3><label>Votre prénom<input type="text" id="nm" maxlength="30" required autocomplete="given-name"></label><label>Niveau que vous visez<select id="gl">${LV.map(x=>`<option ${x==='B2'?'selected':''}>${x}</option>`).join('')}</select></label><button class="go">Commencer l'examen ${l}</button>${l==='A1'?'<small>Vous avez déjà un bon niveau ? Choisissez une autre station sur la ligne.</small>':''}</form>`;
+const framed=(()=>{try{return self.top!==self}catch{return true}})();   // dans un cadre, les téléchargements sont bloqués
+function candidats(){return `<section class="band"><div class="in"><h2>Candidats sur cet appareil</h2>${DB.list.length?`<ul class="who">${DB.list.map(c=>{const ok=LV.filter(l=>c.att.some(a=>a.level===l&&verdict(a).pass));return `<li><span><strong>${esc(c.name)}</strong>${c.id===S.id?' (en cours)':''}<br><small>${ok.length?'Validé : '+ok.join(', '):'Aucun niveau validé'}, objectif ${c.goal}</small></span><span class="row">${del===c.id?`<button data-del2="${c.id}">Supprimer définitivement</button><button data-del="">Annuler</button>`:`${c.id===S.id?'':`<button data-who="${c.id}">Continuer</button>`}<button class="lnk" data-del="${c.id}">Supprimer</button>`}</span></li>`}).join('')}</ul>`:'<p>Plusieurs personnes peuvent utiliser le même appareil. Chacune a son parcours et ses notes.</p>'}
+<div class="row">${S.id?'<button data-who="">Ajouter un candidat</button>':''}${framed?'':`${S.id?'<button class="lnk" data-exp>Télécharger ma progression</button>':''}<label class="file">Reprendre depuis un fichier<input type="file" id="imp" accept=".json,application/json"></label>`}</div>
+<p class="dim" role="status" style="margin-top:12px">${info||(saved?(framed||!S.id?'':'Pour changer d\'appareil, téléchargez votre progression puis ouvrez le fichier sur l\'autre.'):'Ce navigateur bloque l\'enregistrement : vos notes seront perdues à la fermeture de la page.')}</p></div></section>`}
+
+/* ---------- examen ---------- */
+function start(l){if(!S.draft||S.draft.level!==l){S.draft={level:l,ver:S.att.filter(a=>a.level===l).length%2,ans:{},plays:{},secs:0,step:0};saveDraft(true)}step=S.draft.step||0;view='exam';ask=false;draw()}
+function qh(x,id,key){const v=S.draft.ans[id];return x.k==='m'?`<fieldset class="q"><legend lang="en">${x.q}</legend>${mix(x,key+id).map(([o,i])=>`<label class="op" lang="en"><input type="radio" name="${id}" id="${id}_${i}" value="${i}" ${v===i?'checked':''}>${o}</label>`).join('')}</fieldset>`:`<div class="q"><label class="ql" for="${id}" lang="en">${x.q}</label><input type="text" id="${id}" value="${esc(v)}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Votre réponse"></div>`}
+const secOf=(f,s)=>items(f).filter(i=>i.s===s);
+const has=v=>v!=null&&String(v).trim()!=='';
+const cnt=(f,s)=>{const a=S.draft.ans;if(s==='W')return words(a.W)+' mots';if(s==='S')return 'libre';const q=secOf(f,s);return q.filter(i=>has(a[i.id])).length+'/'+q.length};
+function exam(){const d=S.draft,l=d.level,v=d.ver,f=form(l,v),k=ST[step],key=l+v;let h='';
+if(k==='L')h=`<h2>Écoute</h2><p>Lisez les questions, puis écoutez. Vous avez ${maxPlay(l)} écoutes par audio.</p>`+f.L.map((a,i)=>`<h3 lang="en">${a.title}</h3>${ply(l,v,'L'+(i+1),maxPlay(l))}${a.qs.map((x,j)=>qh(x,`L${i}-${j}`,key)).join('')}`).join('');
+if(k==='D')h=`<h2>Dictée à trous</h2><p>Écoutez chaque phrase et écrivez les mots manquants. Vous avez 3 écoutes par phrase.</p>`+f.D.map((s,i)=>{let j=0;return `<div class="q">${ply(l,v,'D'+(i+1),3)}<p class="dic" lang="en">${s.replace(/\[[^\]]+\]/g,()=>{const id=`D${i}-${j++}`;return `<input type="text" id="${id}" aria-label="Phrase ${i+1}, mot ${j}" value="${esc(d.ans[id])}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">`})}</p></div>`}).join('');
+if(k==='G')h=`<h2>Grammaire et vocabulaire</h2><p>Choisissez la bonne réponse, ou écrivez le mot qui manque. Quand un mot est donné entre parenthèses, mettez-le à la bonne forme.</p>`+f.G.map((x,i)=>qh(x,'G'+i,key)).join('');
+if(k==='R')h=`<h2>Lecture</h2><h3 lang="en">${f.R.title}</h3><div class="txt" lang="en">${f.R.text}</div>`+f.R.qs.map((x,i)=>qh(x,'R'+i,key)).join('');
+if(k==='W')h=`<h2>Écrit</h2><div class="q"><label class="ql" for="W" lang="en">${f.W.q}</label><p class="dim">Écrivez sans traducteur ni correcteur. À la fin, vous pourrez faire corriger votre texte.</p><textarea id="W" lang="en" spellcheck="false" autocorrect="off">${esc(d.ans.W)}</textarea><small id="wc">${words(d.ans.W)} mots sur ${f.W.min} demandés</small></div>`;
+if(k==='S')h=`<h2>Oral : écoutez et répétez</h2><p>Cette partie n'est pas notée. Écoutez la phrase, répétez-la à voix haute, puis comparez.${dict?" Le micro utilise la reconnaissance vocale de votre navigateur, qui peut envoyer votre voix à son éditeur.":''}</p>`+f.S.map((s,i)=>`<div class="q">${ply(l,v,'S'+(i+1),0)}<div class="row">${dict?`<button data-mic="${i}">Parler</button>`:''}<button data-show="${i}">Voir la phrase</button></div><p id="sp${i}" lang="en" style="margin-top:12px" role="status"></p></div>`).join('')+(dict?'':`<p class="dim">Le micro n'est pas disponible ici. Il marche dans Chrome ou Edge.</p>`);
+const miss=items(f).filter(i=>!has(d.ans[i.id])).length+(words(d.ans.W)?0:1);
+app.innerHTML=`<section class="band hero" style="padding-block:20px"><div class="in"><div class="row" style="justify-content:space-between"><strong style="font-size:25px">Examen ${l}</strong><span><span id="tm"></span> sur ${INFO[l].min} min conseillées</span></div><nav class="steps" aria-label="Épreuves">${ST.map((s,i)=>`<button data-step="${i}" ${i===step?'aria-current="step"':''}>${SN[s]} <span id="c${s}">${cnt(f,s)}</span></button>`).join('')}</nav></div></section>
+<section class="band"><div class="in" style="max-width:860px">${h}
+${step===5&&ask?`<div class="note" role="alert"><p><strong>${miss===1?'Il reste une réponse vide.':`Il reste ${miss} réponses vides.`}</strong> Une réponse vide compte zéro.</p><div class="row"><button class="go" data-end="1">Terminer quand même</button><button data-noask>Continuer l'examen</button></div></div>`:''}
+<div class="nav">${step?`<button data-step="${step-1}">Précédent</button>`:`<button data-home>Quitter et reprendre plus tard</button>`}${step<5?`<button class="go" data-step="${step+1}">Suivant : ${SN[ST[step+1]].toLowerCase()}</button>`:`<button class="go" data-end="${miss?0:1}"   >Terminer l'examen</button>`}</div></div></section>`;tick()}
+const tick=()=>{const t=$('#tm');if(t&&S.draft)t.textContent=Math.floor(S.draft.secs/60)+' min'};
+setInterval(()=>{if(view==='exam'&&S.draft&&!document.hidden){S.draft.secs++;tick();if(S.draft.secs%30===0)loc()}},1000);
+
+/* ---------- correction ---------- */
+function finish(){const d=S.draft,f=form(d.level,d.ver),a={id:'att-'+Date.now(),at:Date.now(),level:d.level,ver:d.ver,ans:d.ans,secs:d.secs,sk:mark(f,d.ans),w:null};S.draft=null;saveAtt(a);cur=a.id;view='result';draw()}
+const CR=[['Consigne','Le texte répond à la demande, avec la bonne longueur et le bon ton.'],['Cohérence','Les idées s\'enchaînent et se suivent facilement.'],['Vocabulaire','Les mots sont justes et variés pour ce niveau.'],['Grammaire','Les temps, les accords et l\'ordre des mots sont corrects.']];
+const demande=a=>{const f=form(a.level,a.ver);return `Tu es un examinateur d'anglais strict et juste (échelle CECRL). Corrige ce texte écrit par un francophone pour le niveau ${a.level}.
+
+Consigne : ${f.W.q}
+Longueur minimale : ${f.W.min} mots. Longueur du texte : ${words(a.ans.W)} mots.
+
+Donne quatre notes de 0 à 5, par rapport à ce qu'on attend au niveau ${a.level} : consigne, cohérence, vocabulaire, grammaire. 2,5 veut dire limite, 3,5 veut dire clairement au niveau.
+Donne ensuite les erreurs les plus importantes avec leur correction et une courte explication en français, puis une version corrigée du texte qui garde mes idées.
+
+Texte :
+${a.ans.W}`};
+function ecrit(a){const w=a.w;if(!words(a.ans.W))return "<p>Vous n'avez pas écrit de texte.</p>";
+return `${w?`<p><strong>${fr(w.score)} sur 20</strong> : ${CR.map((c,i)=>c[0].toLowerCase()+' '+fr(w.n[i])).join(', ')} (sur 5). Note indicative, hors total.</p>`:"<p>Le site ne corrige pas les textes lui-même. Copiez la demande ci-dessous et donnez-la à un professeur ou à un assistant IA, puis notez ici les quatre résultats.</p>"}<div class="row"><button data-copy>Copier la demande de correction</button><small role="status" id="cp"></small></div>`}
+function detailEcrit(a){if(!words(a.ans.W))return '';return `<details ${a.w?'':'open'}><summary>Écrit${a.w?', '+fr(a.w.score)+'/20':''}</summary><div class="two"><div><h3>Votre texte</h3><div class="txt" lang="en">${esc(a.ans.W)}</div><h3><label for="dm">Demande de correction</label></h3><textarea id="dm" readonly style="min-height:170px;font-size:15px;margin-bottom:24px">${esc(demande(a))}</textarea></div>
+<form id="nw"><h3>Notes de l'écrit, sur 5</h3><div class="crit">${CR.map((c,i)=>`<label for="n${i}">${c[0]}<small>${c[1]}</small></label><select id="n${i}" required><option value="">–</option>${Array.from({length:11},(_,k)=>k/2).map(x=>`<option value="${x}" ${a.w&&Math.abs(a.w.n[i]-x)<.01?'selected':''}>${fr(x)}</option>`).join('')}</select>`).join('')}</div><button>Enregistrer les notes</button></form></div></details>`}
+function rq(x,id,a){const v=a.ans[id],g=good(x,v),r=x.k==='m'?x.o[0]:x.a[0],y=x.k==='m'?x.o[v]:v;return `<div class="rv"><p lang="en"><strong>${x.q}</strong></p><p class="${g?'ok':'ko'}">${g?'Juste':'Faux'} : <span lang="en">${has(y)?esc(y):'pas de réponse'}</span></p>${g?'':`<p>Bonne réponse : <strong lang="en">${r}</strong></p>`}<p class="dim">${x.e}</p></div>`}
+function result(){const a=S.att.find(x=>x.id===cur);if(!a){view='home';return home()}const f=form(a.level,a.ver),l=a.level,V=verdict(a),i=LV.indexOf(l),low=['L','D','G','R'].sort((x,y)=>V.p[x]-V.p[y])[0],key=n=>ply(l,a.ver,n,0),
+head=V.pass?`Niveau ${l} validé`:`Niveau ${l} pas encore validé`,
+sc=s=>`${a.sk[s][0]}/${a.sk[s][1]}`,
+msg=V.pass?(i<5?`Le niveau ${LV[i+1]} est ouvert. ${V.p[low]<70?`Avant de continuer, travaillez surtout ceci : ${SK[low].toLowerCase()}.`:''}`:'Vous êtes au bout de la ligne.'):`${V.tot<70?'Il faut 70 % au total.':'Le total suffit, mais il faut au moins 50 % dans chaque épreuve.'} Votre point faible : ${SK[low].toLowerCase()}. Relisez vos erreurs, puis repassez le niveau avec l'autre version.`;
+app.innerHTML=`<section class="band hero"><div class="in two" style="align-items:end"><div><h1>${head}</h1><p>${msg}</p><div class="row" style="margin-top:20px">${V.pass&&i<5?`<button class="go" data-sel="${LV[i+1]}">Aller au niveau ${LV[i+1]}</button>`:V.pass?'':`<button class="go" data-sel="${l}">Repasser ${l}</button>`}<button data-home>Retour au parcours</button></div></div><div><div class="big">${V.tot} %</div><span>${day(a.at)}, ${Math.max(1,Math.round(a.secs/60))} min</span></div></div></section>
+<section class="band"><div class="in"><div class="two"><div><h2>Vos notes</h2>${bars(V.p)}<small>Le trait vertical marque les 50 % à atteindre.</small></div>
+<div><h2>Écrit</h2>${ecrit(a)}</div></div>
+<h2 style="margin-top:34px">Correction détaillée</h2>
+${detailEcrit(a)}
+<details><summary>Écoute, ${sc('L')}</summary>${f.L.map((s,j)=>`<h3 lang="en">${s.title}</h3>${key('L'+(j+1))}<div class="txt" lang="en">${s.say.map(x=>(s.say.length>1?'– ':'')+x[1]).join('\n')}</div>${s.qs.map((x,n)=>rq(x,`L${j}-${n}`,a)).join('')}`).join('')}</details>
+<details><summary>Dictée, ${sc('D')}</summary>${f.D.map((s,j)=>{let n=0;return `<div class="rv">${key('D'+(j+1))}<p lang="en">${s.replace(/\[([^\]]+)\]/g,(_,g)=>{const v=a.ans[`D${j}-${n++}`],o=g.split('|');return good({a:o},v)?`<mark class="ok">${esc(v)}</mark>`:`<mark class="ko"><s>${has(v)?esc(v):'vide'}</s></mark> <mark class="ok">${o[0]}</mark>`})}</p></div>`}).join('')}</details>
+<details><summary>Grammaire, ${sc('G')}</summary>${f.G.map((x,j)=>rq(x,'G'+j,a)).join('')}</details>
+<details><summary>Lecture, ${sc('R')}</summary><div class="txt" lang="en">${f.R.text}</div>${f.R.qs.map((x,j)=>rq(x,'R'+j,a)).join('')}</details></div></section>`}
+
+function draw(){stop();if(view==='exam'&&!S.draft)view='home';view==='exam'?exam():view==='result'?result():home()}
+const go=()=>{draw();scrollTo(0,0)};
+
+/* ---------- oral ---------- */
+let mic=null,said='';
+function heard(txt,fin){if(mic==null)return;const p=$('#sp'+mic);if(!p)return;const t=form(S.draft.level,S.draft.ver).S[mic];if(!fin){p.textContent=txt;return}const h=norm(txt).split(' '),w=t.split(' '),okk=w.map(x=>{const i=h.indexOf(norm(x));if(i<0)return false;h.splice(i,1);return true});
+p.innerHTML=`<span lang="fr">Compris :</span> ${esc(txt)||'…'}<br><span lang="fr">Phrase :</span> ${w.map((x,i)=>`<mark class="${okk[i]?'ok':'ko'}">${esc(x)}</mark>`).join(' ')}<br><span lang="fr" class="dim">${okk.filter(Boolean).length} mots reconnus sur ${w.length}. La reconnaissance vocale peut se tromper.</span>`}
+const SR=self.SpeechRecognition||self.webkitSpeechRecognition,dict=!!SR;let rec=null;
+function talk(b){if(rec){rec.stop();return}au.pause();mic=+b.dataset.mic;said='';b.textContent='Arrêter';const r=rec=new SR();r.lang='en-GB';r.interimResults=true;let err=false;
+r.onresult=e=>{said=[...e.results].map(x=>x[0].transcript).join(' ');heard(said)};
+r.onerror=e=>{err=true;const p=$('#sp'+mic);if(p&&e.error!=='aborted')p.textContent=e.error==='no-speech'?"Rien n'a été entendu. Réessayez plus près du micro.":"Le micro n'a pas pu démarrer. Répétez à voix haute, puis comparez avec la phrase."};
+r.onend=()=>{rec=null;b.textContent='Parler';if(!err&&said)heard(said.trim(),true)};
+try{r.start()}catch{rec=null;b.textContent='Parler'}}
+
+/* ---------- actions ---------- */
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+if('play'in d)return play(b);
+if('mic'in d)return talk(b);
+if('show'in d){$('#sp'+d.show).textContent=form(S.draft.level,S.draft.ver).S[d.show];return}
+if('sel'in d){const same=view==='home';sel=d.sel;view='home';const y=scrollY;draw();same?scrollTo(0,y):scrollTo(0,0);app.querySelector(`.st[data-sel="${sel}"]`)?.focus({preventScroll:true});return}
+if('start'in d){start(d.start);scrollTo(0,0);return}
+if('step'in d){step=S.draft.step=+d.step;ask=false;saveDraft();return go()}
+if('home'in d){if(view==='exam')saveDraft(true);view='home';sel=null;return go()}
+if('att'in d){cur=d.att;view='result';return go()}
+if('noask'in d){ask=false;return draw()}
+if('end'in d){if(d.end==='1'){finish();scrollTo(0,0)}else{ask=true;draw();app.querySelector('[data-noask]').focus()}return}
+if('who'in d){pick(d.who);loc();try{localStorage.setItem(KEY,JSON.stringify(DB))}catch{}go();if(!d.who)$('#nm').focus();return}
+if('del'in d){del=d.del||null;const y=scrollY;draw();scrollTo(0,y);return}
+if('del2'in d){DB.list=DB.list.filter(c=>c.id!==d.del2);if(S.id===d.del2)pick(DB.list[0]?.id);del=null;try{localStorage.setItem(KEY,JSON.stringify(DB))}catch{}return go()}
+if('exp'in d){const u=URL.createObjectURL(new Blob([JSON.stringify({type:KEY,candidat:S})],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='examen-anglais-'+(S.name.normalize('NFD').replace(/[^a-z0-9]+/gi,'')||'candidat')+'.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),5000);return}
+if('copy'in d){const t=$('#dm'),ok=()=>{$('#cp').textContent='Copié.'},man=()=>{t.closest('details').open=true;t.focus();t.select();$('#cp').textContent='Copie bloquée : le texte est sélectionné plus bas, copiez-le à la main.'};navigator.clipboard?navigator.clipboard.writeText(t.value).then(ok,man):man()}});
+app.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='new'){const n=$('#nm').value.trim();if(!n){$('#nm').value='';$('#nm').reportValidity();return}const l=sel||'A1';create(n,$('#gl').value);start(l);scrollTo(0,0)}
+else if(e.target.id==='nw'){const a=S.att.find(x=>x.id===cur),n=[0,1,2,3].map(i=>+$('#n'+i).value);a.w={n,score:n.reduce((x,y)=>x+y,0)};saveAtt(a);go()}});
+app.addEventListener('change',e=>{if(e.target.id!=='imp')return;const f=e.target.files[0];if(!f)return;f.text().then(t=>{const j=JSON.parse(t),c=j.type===KEY&&clean(j.candidat);if(!c)throw 0;const i=DB.list.findIndex(x=>x.id===c.id);if(i>=0){const o=DB.list[i],has=new Set(c.att.map(a=>a.at));c.att.push(...o.att.filter(a=>!has.has(a.at)));if((o.draft?.ts||0)>(c.draft?.ts||0))c.draft=o.draft;DB.list[i]=c}else DB.list.push(c);pick(c.id);loc();info='Progression de '+esc(c.name)+' reprise.'}).catch(()=>{info="Ce fichier n'est pas une progression de ce site."}).finally(()=>{const y=scrollY;draw();scrollTo(0,y)})});
+app.addEventListener('input',e=>{const t=e.target,d=S.draft;if(!d||view!=='exam'||t.closest('form'))return;if(t.type==='radio')d.ans[t.name]=+t.value;else if(t.id)d.ans[t.id]=t.value;
+const f=form(d.level,d.ver),k=ST[step];$('#c'+k).textContent=cnt(f,k);if(t.id==='W')$('#wc').textContent=`${words(t.value)} mots sur ${f.W.min} demandés`;saveDraft()});
+addEventListener('pagehide',()=>{if(S.draft)loc()});
+
+/* ---------- démarrage ---------- */
+try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&Array.isArray(j.list)){DB.list=j.list.map(clean).filter(Boolean);pick(j.cur)}}catch{}
+draw();
+}
+</script></body></html>
